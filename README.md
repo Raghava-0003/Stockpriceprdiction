@@ -89,6 +89,6 @@ Feel free to fork this repo and submit pull requests.
 
 🏆 Author
 Raghava Kayala
-📧 [Your Email]
-🔗 [LinkedIn/GitHub Profile Link]
+📧 [kayalaraghava03@gmail.com]
+🔗 [www.linkedin.com/in/raghavendra-kayala]
 
